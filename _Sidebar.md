@@ -1,5 +1,5 @@
 - 文档
-  - [Sentinel 介绍](https://github.com/alibaba/sentinel-golang/wiki/介绍)
+  - [整体介绍](https://github.com/alibaba/sentinel-golang/wiki/介绍)
   - [新手指南](https://github.com/alibaba/sentinel-golang/wiki/新手指南)
   - [流量控制](https://github.com/alibaba/sentinel-golang/wiki/流量控制)
   - [系统自适应流控](https://github.com/alibaba/sentinel-golang/wiki/系统自适应流控)
