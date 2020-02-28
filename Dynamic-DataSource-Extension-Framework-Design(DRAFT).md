@@ -25,7 +25,7 @@ type PropertyHandlePair struct {
 ```
 
 the workflow of updating is as below:
-![](http://processon.com/chart_image/5cf8abeee4b00d2a1abc5852.png)
+![](https://img-blog.csdnimg.cn/20200229000115780.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3UwMTA4NTMyNjE=,size_16,color_FFFFFF,t_70)
 
 1. Read dynamic datasource message;
 2. iterate PropertyHandlePair List to handle dynamic datasource message;
