@@ -22,6 +22,28 @@ type PropertyHandlePair struct {
 	Converter DataConverter
 	Updater UpdateProperty
 }
+
+func NewDataSourceHandlePair(convert DataConverter, updater UpdateProperty) *DataSourceHandlePair {
+	return &DataSourceHandlePair{
+		Converter: convert,
+		Updater:   updater,
+	}
+}
+
+// The generic interface to describe the datasource
+// Each DataSource instance listen in one property type.
+type DataSource interface {
+	// Read original data from the data source.
+	ReadSource() interface{}
+	// Load data source as the target type.
+	LoadConfig()
+	// Initialize, init datasource and load initial rules
+	// start listener
+	Initialize()
+	// Close the data source.
+	io.Closer
+}
+
 ```
 
 the workflow of updating is as below:
