@@ -15,11 +15,10 @@ import (
 // PropertyConvert is to convert source message to the specific properties.
 type PropertyConvert func(src []byte) interface{}
 
-// update
-// data: Configuration data from dynamic data sources
+// PropertyUpdate is to update the specific properties to downstream.
 type PropertyUpdate func(data interface{}) error
 
-// For a datasource message;
+// DataSourceHandler encapsulate the Converter and updater of property.
 // converter convert the message to the specific property
 // updater update the specific property to downstream.
 type DataSourceHandler struct {
@@ -27,7 +26,7 @@ type DataSourceHandler struct {
 	Update  PropertyUpdate
 }
 
-func NewDataSourceHandlePair(convert PropertyConvert, update PropertyUpdate) *DataSourceHandler {
+func NewDataSourceHandler(convert PropertyConvert, update PropertyUpdate) *DataSourceHandler {
 	return &DataSourceHandler{
 		Convert: convert,
 		Update:  update,
