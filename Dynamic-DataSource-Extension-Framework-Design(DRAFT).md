@@ -47,10 +47,16 @@ type DataSource interface {
 ```
 
 the workflow of updating is as below:
-![](http://processon.com/chart_image/5cf8abeee4b00d2a1abc5852.png)
+![](https://img-blog.csdnimg.cn/20200302001548471.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3UwMTA4NTMyNjE=,size_16,color_FFFFFF,t_70)
 
 1. Read dynamic datasource message;
 2. iterate DataSourceHandler List to handle dynamic datasource message;
 3. Call Convert function of DataSourceHandler to convert raw message to specific property;
 4. Call Update function of DataSourceHandler to update specific property to downstream component.
+
+Here is the DRAFT PR associated to this design.
+[https://github.com/alibaba/sentinel-golang/pull/73/files](https://github.com/alibaba/sentinel-golang/pull/73/files)
+
+
+
 
