@@ -6,27 +6,31 @@ This article focuses on the design of updating the property on the application s
 
 Data Model:
 ```go
-// DataConverter is to convert source message to the specific properties.
-type DataConverter func(source interface{}) interface{}
+package extension
 
-// update the dynamic property to destination component
+import (
+	"io"
+)
+
+// PropertyConvert is to convert source message to the specific properties.
+type PropertyConvert func(src []byte) interface{}
+
+// update
 // data: Configuration data from dynamic data sources
-type UpdateProperty func(data interface{}) error
+type PropertyUpdate func(data interface{}) error
 
 // For a datasource message;
 // converter convert the message to the specific property
 // updater update the specific property to downstream.
-type PropertyHandlePair struct {
-	// the property after converting by converter
-	Property interface{}
-	Converter DataConverter
-	Updater UpdateProperty
+type DataSourceHandler struct {
+	Convert PropertyConvert
+	Update  PropertyUpdate
 }
 
-func NewDataSourceHandlePair(convert DataConverter, updater UpdateProperty) *DataSourceHandlePair {
-	return &DataSourceHandlePair{
-		Converter: convert,
-		Updater:   updater,
+func NewDataSourceHandlePair(convert PropertyConvert, update PropertyUpdate) *DataSourceHandler {
+	return &DataSourceHandler{
+		Convert: convert,
+		Update:  update,
 	}
 }
 
@@ -34,16 +38,13 @@ func NewDataSourceHandlePair(convert DataConverter, updater UpdateProperty) *Dat
 // Each DataSource instance listen in one property type.
 type DataSource interface {
 	// Read original data from the data source.
-	ReadSource() interface{}
-	// Load data source as the target type.
-	LoadConfig()
+	ReadSource() []byte
 	// Initialize, init datasource and load initial rules
 	// start listener
 	Initialize()
 	// Close the data source.
 	io.Closer
 }
-
 ```
 
 the workflow of updating is as below:
