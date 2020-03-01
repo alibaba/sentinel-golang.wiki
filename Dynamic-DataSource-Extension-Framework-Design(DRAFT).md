@@ -53,3 +53,4 @@ the workflow of updating is as below:
 2. iterate DataSourceHandler List to handle dynamic datasource message;
 3. Call Convert function of DataSourceHandler to convert raw message to specific property;
 4. Call Update function of DataSourceHandler to update specific property to downstream component.
+
