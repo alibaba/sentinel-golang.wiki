@@ -47,9 +47,9 @@ type DataSource interface {
 ```
 
 the workflow of updating is as below:
-![](https://img-blog.csdnimg.cn/20200229000115780.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3UwMTA4NTMyNjE=,size_16,color_FFFFFF,t_70)
+![](http://processon.com/chart_image/5cf8abeee4b00d2a1abc5852.png)
 
 1. Read dynamic datasource message;
-2. iterate PropertyHandlePair List to handle dynamic datasource message;
-3. Call Converter of PropertyHandlePair func to convert raw message to specific property;
-4. Call Updater of PropertyHandlePair func to update specific property to downstream component.
+2. iterate DataSourceHandler List to handle dynamic datasource message;
+3. Call Convert function of DataSourceHandler to convert raw message to specific property;
+4. Call Update function of DataSourceHandler to update specific property to downstream component.
