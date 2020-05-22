@@ -1,8 +1,8 @@
 ## 0.3.0
 
-(staging)
+In this version, we've brought circuit breaking feature to Sentinel Go, which is used to provide stability and prevent cascading failures in distributed systems. Currently Sentinel Go provides two kinds of strategies: RTT-based (slow request ratio) and error-based (error ratio/error count).
 
-## Features / Enhancements
+### Features / Enhancements
 
 - Add circuit breaking support ([#18](https://github.com/alibaba/sentinel-golang/pull/18), [#152](https://github.com/alibaba/sentinel-golang/pull/152))
 - Refactor the mechanism of recording error in SentinelEntry/StatisticSlot and polish `api.Tracer` ([#143](https://github.com/alibaba/sentinel-golang/pull/143), [#153](https://github.com/alibaba/sentinel-golang/pull/153))
@@ -14,7 +14,7 @@
 
 ## 0.2.0
 
-## Features / Enhancements
+### Features / Enhancements
 
 - Add basic abstraction for data-source extension ([#73](https://github.com/alibaba/sentinel-golang/pull/73))
 - Unify general configuration and logging configuration ([#56](https://github.com/alibaba/sentinel-golang/pull/56))
@@ -25,6 +25,6 @@
 - Add refreshable file data-source implementation ([#86](https://github.com/alibaba/sentinel-golang/pull/86))
 - Add support for collecting CPU usage for SystemRule and add `stat.system.collectIntervalMs` config item
 
-## Bug fixes
+### Bug fixes
 
 - Fix bugs in reading logic of MetricLogSearcher
