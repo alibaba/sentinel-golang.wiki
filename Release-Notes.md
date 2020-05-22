@@ -1,3 +1,17 @@
+## 0.3.0
+
+(staging)
+
+## Features / Enhancements
+
+- Add circuit breaking support ([#18](https://github.com/alibaba/sentinel-golang/pull/18), [#152](https://github.com/alibaba/sentinel-golang/pull/152))
+- Refactor the mechanism of recording error in SentinelEntry/StatisticSlot and polish `api.Tracer` ([#143](https://github.com/alibaba/sentinel-golang/pull/143), [#153](https://github.com/alibaba/sentinel-golang/pull/153))
+- Improve mechanism of reusing TokenResult to reduce memory footprint ([#149](https://github.com/alibaba/sentinel-golang/pull/149), [#142](https://github.com/alibaba/sentinel-golang/pull/142))
+- Add etcd v3 data-source implementation ([#115](https://github.com/alibaba/sentinel-golang/pull/115))
+- Add adapter for echo Web framework ([#95](https://github.com/alibaba/sentinel-golang/pull/95))
+- Support carrying additional attachments with `sentinel.Entry(options)` ([#124](https://github.com/alibaba/sentinel-golang/pull/124))
+- Remove unnecessary division checking for interval of SlidingWindowMetric ([#134](https://github.com/alibaba/sentinel-golang/pull/134))
+
 ## 0.2.0
 
 ## Features / Enhancements
