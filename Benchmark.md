@@ -1,6 +1,8 @@
 # 测试环境
 CPU：Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz (32 Cores)
+
 OS：Red Hat 4.8.2-16
+
 golang version: 1.14.3
 
 # 吞吐量对比
