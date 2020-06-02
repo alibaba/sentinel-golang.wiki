@@ -36,6 +36,8 @@ Benchmark_Single_StatEntry_4000-32     	            4739	    274000 ns/op	     3
 | 4000 | 4807 | 4739 | 1.4% |
 
 ## 多线程影响
+测试排序数组长度是200(Baseline是124702)时候，并发4/8/16/32协程并发下的性能：
+
 ```
 Benchmark_Directly_Concurrency4-32      	 2005906	       618 ns/op	      32 B/op	       1 allocs/op
 Benchmark_StatEntry_Concurrency4-32     	 1576730	       664 ns/op	     352 B/op	       9 allocs/op
@@ -46,3 +48,8 @@ Benchmark_StatEntry_Concurrency16-32    	 1450534	       713 ns/op	     352 B/op
 Benchmark_Directly_Concurrency32-32     	 2778534	       601 ns/op	      32 B/op	       1 allocs/op
 Benchmark_StatEntry_Concurrency32-32    	 1384327	      1095 ns/op	     353 B/op	       9 allocs/op
 ```
+# 内存占用情况
+测试场景：6000 个资源循环跑（即单机的极端场景，目前最多支持 6000 个 entry）
+* 单协程不断循环运行：内存占用约 30 MB
+* 8协程不断循环运行：内存占用约 36 MB
+
