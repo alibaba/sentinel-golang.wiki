@@ -6,7 +6,7 @@ OS：Red Hat 4.8.2-16
 golang version: 1.14.3
 
 # 吞吐量对比
-测试单线程/多线程模式下接入 Sentinel 与不接入 Sentinel 吞吐量的对比。我们通过执行一些 CPU 密集型操作（小数组排序）来模拟不同 QPS 下的情况。测试例子参考：
+测试单线程/多线程模式下接入 Sentinel 与不接入 Sentinel 吞吐量的对比。我们通过执行一些 CPU 密集型操作（小数组排序）来模拟不同 QPS 下的情况。测试例子参考：[Benchmark](https://github.com/louyuting/sentinel-golang/tree/add_benchmark/tests)
 
 ## 单线程吞吐量
 
@@ -70,7 +70,7 @@ Benchmark_Single_StatEntry_4000 	   18162	    198686 ns/op	     129 B/op	       
 而单机 QPS 在 6W 以下的时候，Sentinel 的性能损耗就比较小了，对大多数场景来说都适用。
 
 ## 多线程影响
-测试排序数组长度是200()时候，并发4/8/16/32协程并发下的性能：
+测试排序数组长度是200时候，并发4/8/16/32/32+协程并发下的性能：
 
 | 并发数 | With Sentinel(QPS) | 性能 |
 |--|--|--|
