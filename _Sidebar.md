@@ -9,6 +9,7 @@
   - [通用配置项](https://github.com/alibaba/sentinel-golang/wiki/通用配置项)
   - [日志](https://github.com/alibaba/sentinel-golang/wiki/日志)
   - [动态数据源扩展](https://github.com/alibaba/sentinel-golang/wiki/动态数据源扩展设计)
+  - [Benchmark](https://github.com/alibaba/sentinel-golang/wiki/Benchmark)
 
 - [Related Blog](https://github.com/alibaba/sentinel-golang/wiki/Blog-Posts)
 - [Awesome Sentinel](https://github.com/sentinel-group/sentinel-awesome)
