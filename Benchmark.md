@@ -9,31 +9,65 @@ golang version: 1.14.3
 测试单线程/多线程模式下接入 Sentinel 与不接入 Sentinel 吞吐量的对比。我们通过执行一些 CPU 密集型操作（小数组排序）来模拟不同 QPS 下的情况。测试例子参考：
 
 ## 单线程吞吐量
+
 ```
-Benchmark_Single_Directly_50-32         	 1000000	      1187 ns/op	      32 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_50-32        	  311342	      5670 ns/op	     352 B/op	       9 allocs/op
-Benchmark_Single_Directly_100-32        	  307274	      3667 ns/op	      32 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_100-32       	  121216	      8795 ns/op	     352 B/op	       9 allocs/op
-Benchmark_Single_Directly_200-32        	  124702	      8440 ns/op	      32 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_200-32       	   75883	     14862 ns/op	     352 B/op	       9 allocs/op
-Benchmark_Single_Directly_500-32        	   43726	     27347 ns/op	      32 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_500-32       	   33559	     33363 ns/op	     353 B/op	       9 allocs/op
-Benchmark_Single_Directly_1000-32       	   19476	     51843 ns/op	      32 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_1000-32      	   16401	     63084 ns/op	     353 B/op	       9 allocs/op
-Benchmark_Single_Directly_2000-32       	    9606	    118087 ns/op	      32 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_2000-32      	    8912	    116003 ns/op	     354 B/op	       9 allocs/op
-Benchmark_Single_Directly_4000-32      	            4807	    242000 ns/op	      37 B/op	       1 allocs/op
-Benchmark_Single_StatEntry_4000-32     	            4739	    274000 ns/op	     360 B/op	       9 allocs/op
+Benchmark_Single_Directly_50    	 4081059	       882 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_50    	 4075447	       886 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_50    	 4065984	       884 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_50   	 2508170	      1434 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_50   	 2508332	      1435 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_50   	 2506646	      1437 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_Directly_100   	 1504512	      2391 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_100   	 1506342	      2393 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_100   	 1500378	      2393 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_100  	 1224729	      2937 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_100  	 1225106	      3257 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_100  	 1168003	      2935 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_Directly_200   	  613916	      5899 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_200   	  609230	      5915 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_200   	  612487	      5910 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_200  	  556461	      6473 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_200  	  561085	      6477 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_200  	  550544	      6461 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_Directly_500   	  190442	     18859 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_500   	  185095	     18902 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_500   	  191236	     18889 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_500  	  185674	     19426 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_500  	  185353	     19444 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_500  	  185371	     19487 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_Directly_1000  	   86101	     41642 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_1000  	   86492	     41760 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_1000  	   86415	     41769 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_1000 	   83931	     42339 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_1000 	   84270	     42321 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_1000 	   85328	     42420 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_Directly_2000  	   39504	     90540 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_2000  	   39612	     90218 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_Directly_2000  	   39786	     90401 ns/op	      32 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_2000 	   39234	     91519 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_2000 	   39418	     91123 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_2000 	   39360	     91208 ns/op	     128 B/op	       4 allocs/op
+Benchmark_Single_Directly_4000  	   18218	    197592 ns/op	      33 B/op	       1 allocs/op
+Benchmark_Single_Directly_4000  	   18194	    197011 ns/op	      33 B/op	       1 allocs/op
+Benchmark_Single_Directly_4000  	   18213	    197554 ns/op	      33 B/op	       1 allocs/op
+Benchmark_Single_StatEntry_4000 	   18105	    198295 ns/op	     130 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_4000 	   18162	    198432 ns/op	     130 B/op	       4 allocs/op
+Benchmark_Single_StatEntry_4000 	   18162	    198686 ns/op	     129 B/op	       4 allocs/op
 ```
+这里取三组数据的中位值：
 | 数组长度 | Baseline(QPS) | With Sentinel(QPS) | 性能损耗 |
 |--|--|--|--|
-| 50 | 1000000 | 311342 | 68.9% |
-| 100 | 307274 | 121216 | 60.6% |
-| 200 | 124702 | 75883 | 39.1% |
-| 500 | 43726 | 33559 | 23.3% |
-| 1000 | 19476 | 16401 | 15.8% |
-| 2000 | 9606 | 8912 | 7.2% |
-| 4000 | 4807 | 4739 | 1.4% |
+| 50 | 1131221 | 696864 | 38.4% |
+| 100 | 417885 | 340483 | 18.5% |
+| 200 | 169204 | 154487 |  8.7% |
+| 500 |  52940 |  51429 |  2.9% |
+| 1000 | 23946 |  23618 |  1.4% |
+| 2000 | 11061 |  10963 |  0.9% |
+| 4000 |  5061 |   5039 |  0.4% |
+
+可以看到在单机 QPS 非常大的时候（16W+），Sentinel 带来的性能损耗会比较大。这种情况业务逻辑本身的耗时非常小，而 Sentinel 一系列的统计、检查操作会消耗一定的时间。常见的场景有缓存读取操作。
+
+而单机 QPS 在 6W 以下的时候，Sentinel 的性能损耗就比较小了，对大多数场景来说都适用。
 
 ## 多线程影响
 测试排序数组长度是200(Baseline是124702)时候，并发4/8/16/32协程并发下的性能：
