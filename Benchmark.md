@@ -70,18 +70,17 @@ Benchmark_Single_StatEntry_4000 	   18162	    198686 ns/op	     129 B/op	       
 而单机 QPS 在 6W 以下的时候，Sentinel 的性能损耗就比较小了，对大多数场景来说都适用。
 
 ## 多线程影响
-测试排序数组长度是200(Baseline是124702)时候，并发4/8/16/32协程并发下的性能：
+测试排序数组长度是200()时候，并发4/8/16/32协程并发下的性能：
 
-```
-Benchmark_Directly_Concurrency4-32      	 2005906	       618 ns/op	      32 B/op	       1 allocs/op
-Benchmark_StatEntry_Concurrency4-32     	 1576730	       664 ns/op	     352 B/op	       9 allocs/op
-Benchmark_Directly_Concurrency8-32      	 2957827	       594 ns/op	      32 B/op	       1 allocs/op
-Benchmark_StatEntry_Concurrency8-32     	 1493346	       685 ns/op	     352 B/op	       9 allocs/op
-Benchmark_Directly_Concurrency16-32     	 2939598	       593 ns/op	      32 B/op	       1 allocs/op
-Benchmark_StatEntry_Concurrency16-32    	 1450534	       713 ns/op	     352 B/op	       9 allocs/op
-Benchmark_Directly_Concurrency32-32     	 2778534	       601 ns/op	      32 B/op	       1 allocs/op
-Benchmark_StatEntry_Concurrency32-32    	 1384327	      1095 ns/op	     353 B/op	       9 allocs/op
-```
+| 并发数 | With Sentinel(QPS) | 性能 |
+|--|--|--|
+| 1  | 154487 | 100%  |
+| 4  | 586510 | 379% |
+| 8  | 685871 | 443% |
+| 16 |1324503 | 857% |
+| 32 |1449275 | 938% |
+
+
 # 内存占用情况
 测试场景：6000 个资源循环跑（即单机的极端场景，目前最多支持 6000 个 entry）
 * 单协程不断循环运行：内存占用约 30 MB
