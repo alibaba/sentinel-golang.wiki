@@ -1,3 +1,14 @@
+## 0.4.0(staging)
+
+In this version, we've brought hot parameters flow control feature to Sentinel Go, which is used to provide capacity to control hot parameters frequency. Currently Sentinel Go supports basic numeric types(int8、uint8、int16、uint16、int32、uint32、int64、uint64、int、uint)、bool、string、float32 and float64.
+
+### Features / Enhancements
+
+- Add fundamental benchmark ([#154](https://github.com/alibaba/sentinel-golang/pull/154))
+- Improve pooling and time retrieval mechanism to optimize performance ([#155](https://github.com/alibaba/sentinel-golang/pull/155))
+- Add implementation of "frequent" parameter flow control ([#119](https://github.com/alibaba/sentinel-golang/pull/119))
+- Polish data-source helper for rules and rename package of freq_params_traffic module ([#157](https://github.com/alibaba/sentinel-golang/pull/157))
+
 ## 0.3.0
 
 In this version, we've brought circuit breaking feature to Sentinel Go, which is used to provide stability and prevent cascading failures in distributed systems. Currently Sentinel Go provides two kinds of strategies: RTT-based (slow request ratio) and error-based (error ratio/error count).
