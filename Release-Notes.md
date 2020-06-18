@@ -1,6 +1,6 @@
 ## 0.4.0
 
-In this version, we've brought flow control capability for frequent ("hot spot") parameters, which enables detecting top-N visiting parameters and perform fine-grained rate limiting for every "hot" values (or for some specific value). Currently Sentinel Go supports basic numeric types (various int/uint/float types), bool type and string type.
+In this version, we've brought flow control capability for frequent ("hot spot") parameters, which enables detecting top-N visiting parameters and perform fine-grained rate limiting for every "hot" values (or for some specific values). Currently Sentinel Go supports basic numeric types (various int/uint/float types), bool type and string type.
 
 ### Features / Enhancements
 
