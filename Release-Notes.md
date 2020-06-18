@@ -8,6 +8,7 @@ In this version, we've brought hot parameters flow control feature to Sentinel G
 - Improve pooling and time retrieval mechanism to optimize performance ([#155](https://github.com/alibaba/sentinel-golang/pull/155))
 - Add implementation of "frequent" parameter flow control ([#119](https://github.com/alibaba/sentinel-golang/pull/119))
 - Polish data-source helper for rules and rename package of freq_params_traffic module ([#157](https://github.com/alibaba/sentinel-golang/pull/157))
+- Fix bug in unit test Test_UpdateBucket_Concurrent ([#160](https://github.com/alibaba/sentinel-golang/pull/160))
 
 ## 0.3.0
 
