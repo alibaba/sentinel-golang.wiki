@@ -1,17 +1,13 @@
-## 0.4.0(staging)
+## 0.4.0
 
-In this version, we've brought hot parameters flow control feature to Sentinel Go, which is used to provide capacity to control hot parameters frequency. Currently Sentinel Go supports basic numeric types(int8、uint8、int16、uint16、int32、uint32、int64、uint64、int、uint)、bool、string、float32 and float64.
+In this version, we've brought flow control capability for frequent ("hot spot") parameters, which enables detecting top-N visiting parameters and perform fine-grained rate limiting for every "hot" values (or for some specific value). Currently Sentinel Go supports basic numeric types (various int/uint/float types), bool type and string type.
 
 ### Features / Enhancements
 
-- Add fundamental benchmark ([#154](https://github.com/alibaba/sentinel-golang/pull/154))
+- Support flow control for frequent ("hot spot") parameters ([#119](https://github.com/alibaba/sentinel-golang/pull/119))
 - Improve pooling and time retrieval mechanism to optimize performance ([#155](https://github.com/alibaba/sentinel-golang/pull/155))
-- Add implementation of "frequent" parameter flow control ([#119](https://github.com/alibaba/sentinel-golang/pull/119))
-- Polish data-source helper for rules and rename package of freq_params_traffic module ([#157](https://github.com/alibaba/sentinel-golang/pull/157))
-
-### Bug fixes
-
-- Fix bug in unit test Test_UpdateBucket_Concurrent ([#160](https://github.com/alibaba/sentinel-golang/pull/160))
+- Polish data-source helper (canonical converter and updater) for rules ([#157](https://github.com/alibaba/sentinel-golang/pull/157))
+- Add fundamental benchmarks ([#154](https://github.com/alibaba/sentinel-golang/pull/154))
 
 ## 0.3.0
 
