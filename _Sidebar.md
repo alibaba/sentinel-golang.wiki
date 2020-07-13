@@ -12,6 +12,9 @@
   - [日志](https://github.com/alibaba/sentinel-golang/wiki/日志)
   - [Benchmark](https://github.com/alibaba/sentinel-golang/wiki/Benchmark)
 
+- Proposal
+  - [K8S动态数据源]()
+
 - [Related Blog](https://github.com/alibaba/sentinel-golang/wiki/Blog-Posts)
 - [Awesome Sentinel](https://github.com/sentinel-group/sentinel-awesome)
 
