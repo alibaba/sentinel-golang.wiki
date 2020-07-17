@@ -13,7 +13,8 @@
   - [Benchmark](https://github.com/alibaba/sentinel-golang/wiki/Benchmark)
 
 - Proposal
-  - [K8S动态数据源]()
+  - [K8S动态数据源](https://github.com/alibaba/sentinel-golang/wiki/%E6%89%A9%E5%B1%95K8S%E5%8A%A8%E6%80%81%E6%95%B0%E6%8D%AE%E6%BA%90)
+  - [基于Sentinel标准metrics的K8S HPA](https://github.com/alibaba/sentinel-golang/wiki/K8S-HPA-Based-On-Sentinel-Exported-Metric(DRAFT))
 
 - [Related Blog](https://github.com/alibaba/sentinel-golang/wiki/Blog-Posts)
 - [Awesome Sentinel](https://github.com/sentinel-group/sentinel-awesome)
