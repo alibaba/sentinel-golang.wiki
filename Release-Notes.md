@@ -9,6 +9,7 @@
 - Add Consul data-source extension ([#116](https://github.com/alibaba/sentinel-golang/pull/116))
 - Add Nacos data-source extension ([#184](https://github.com/alibaba/sentinel-golang/pull/184))
 - Optimize performance when loading large amount of rules ([#176](https://github.com/alibaba/sentinel-golang/pull/176))
+- Improve rule checking slots with standard BlockError representation ([#187](https://github.com/alibaba/sentinel-golang/pull/187))
 - Carry correct invocation arguments in dubbo-go adapter ([#186](https://github.com/alibaba/sentinel-golang/pull/186))
 
 ### Bug fixes
