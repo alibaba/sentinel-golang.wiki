@@ -1,3 +1,20 @@
+## 0.5.0
+
+(staging)
+
+### Features / Enhancements
+
+- Support arbitrary parameter type in "hot-spot" param flow control ([#185](https://github.com/alibaba/sentinel-golang/pull/185))
+- Support initialization with Sentinel config entity directly ([#162](https://github.com/alibaba/sentinel-golang/pull/162), [#175](https://github.com/alibaba/sentinel-golang/pull/175))
+- Add Consul data-source extension ([#116](https://github.com/alibaba/sentinel-golang/pull/116))
+- Add Nacos data-source extension ([#184](https://github.com/alibaba/sentinel-golang/pull/184))
+- Optimize performance when loading large amount of rules ([#176](https://github.com/alibaba/sentinel-golang/pull/176))
+- Carry correct invocation arguments in dubbo-go adapter ([#186](https://github.com/alibaba/sentinel-golang/pull/186))
+
+### Bug fixes
+
+- Fix index checking logic in `AtomicBucketWrapArray.elementOffset(idx)`
+
 ## 0.4.0
 
 In this version, we've brought flow control capability for frequent ("hot spot") parameters, which enables detecting top-N visiting parameters and perform fine-grained rate limiting for every "hot" values (or for some specific values). Currently Sentinel Go supports basic numeric types (various int/uint/float types), bool type and string type.
