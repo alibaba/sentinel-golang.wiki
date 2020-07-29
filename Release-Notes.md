@@ -1,7 +1,5 @@
 ## 0.5.0
 
-(staging)
-
 ### Features / Enhancements
 
 - Support arbitrary parameter type in "hot-spot" param flow control ([#185](https://github.com/alibaba/sentinel-golang/pull/185))
