@@ -11,13 +11,10 @@
 - Make start time of buckets align with bucketLength in AtomicBucketWrapArray ([#197](https://github.com/alibaba/sentinel-golang/pull/197)
 )
 - Refine the semantics of onComplete: executed when a passed request finished ([#215](https://github.com/alibaba/sentinel-golang/pull/215))
-- Improve unit tests of circuit breaker module to avoid massive log ([#216](https://github.com/alibaba/sentinel-golang/pull/216))
 
 ### Bug fixes
 
 - Fix the bug of circuit breaker half-open state transformation when request is blocked by upcoming rules ([#202](https://github.com/alibaba/sentinel-golang/pull/202))
-- Fix test failure in Windows environment ([#195](https://github.com/alibaba/sentinel-golang/pull/195))
-
 
 ## 0.5.0
 
