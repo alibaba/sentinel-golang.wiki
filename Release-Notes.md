@@ -1,16 +1,15 @@
-## 0.6.0(Staging)
+## 0.6.0 (staging)
 
 ### Features / Enhancements
 
-- Make circuitbreaker.Rule a unified struct entity for all circuit breaking strategies ([#205](https://github.com/alibaba/sentinel-golang/pull/205))
-- Support customizing global logger and export logger functions as default delegate ([#201](https://github.com/alibaba/sentinel-golang/pull/201))
-- Add "warm-up" control behavior support ([#190](https://github.com/alibaba/sentinel-golang/pull/190),[#218](https://github.com/alibaba/sentinel-golang/pull/218))
+- Add "warm-up" control behavior support ([#190](https://github.com/alibaba/sentinel-golang/pull/190), [#218](https://github.com/alibaba/sentinel-golang/pull/218))
 - Add go-micro adapter support ([#214](https://github.com/alibaba/sentinel-golang/pull/214), [#219](https://github.com/alibaba/sentinel-golang/pull/219))
-- Improve the rule entities and default JSON rule parsers in ext/datasource package ([#198](https://github.com/alibaba/sentinel-golang/pull/198)
-- Upgrade nacos-sdk-go to v1.0.0 and polish Nacos data-source ([#199](https://github.com/alibaba/sentinel-golang/pull/199))
-- Make start time of buckets align with bucketLength in AtomicBucketWrapArray ([#197](https://github.com/alibaba/sentinel-golang/pull/197)
-)
+- Make `circuitbreaker.Rule` a unified struct entity for all circuit breaking strategies ([#205](https://github.com/alibaba/sentinel-golang/pull/205))
+- Support customizing global logger and export logger functions as default delegate ([#201](https://github.com/alibaba/sentinel-golang/pull/201))
+- Improve the rule entities and default JSON rule parsers in ext/datasource package ([#198](https://github.com/alibaba/sentinel-golang/pull/198))
 - Refine the semantics of onComplete: executed when a passed request finished ([#215](https://github.com/alibaba/sentinel-golang/pull/215))
+- Upgrade nacos-sdk-go to v1.0.0 and polish Nacos data-source ([#199](https://github.com/alibaba/sentinel-golang/pull/199))
+- Make start time of buckets align with bucketLength in AtomicBucketWrapArray ([#197](https://github.com/alibaba/sentinel-golang/pull/197))
 
 ### Bug fixes
 
