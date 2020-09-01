@@ -3,14 +3,14 @@
 ### Features / Enhancements
 
 - Upgrade nacos-sdk-go to v1.0.0 and polish Nacos data-source ([#199](https://github.com/alibaba/sentinel-golang/pull/199))
-- stat: Make start time of buckets align with bucketLength in AtomicBucketWrapArray ([#197](https://github.com/alibaba/sentinel-golang/pull/197)
-- Improve rule entities and default JSON rule parsers in ext/datasource package ([#198](https://github.com/alibaba/sentinel-golang/pull/198))
+- Make start time of buckets align with bucketLength in AtomicBucketWrapArray ([#197](https://github.com/alibaba/sentinel-golang/pull/197)
+- Improve the rule entities and default JSON rule parsers in ext/datasource package ([#198](https://github.com/alibaba/sentinel-golang/pull/198))
 - Support customizing global logger and export logger functions as default delegate ([#201](https://github.com/alibaba/sentinel-golang/pull/201))
 - Add "warm-up" control behavior support ([#190](https://github.com/alibaba/sentinel-golang/pull/190),[#218](https://github.com/alibaba/sentinel-golang/pull/218))
 - Make circuitbreaker.Rule a unified struct entity for all circuit breaking strategies ([#205](https://github.com/alibaba/sentinel-golang/pull/205))
 - Refine the semantics of onComplete: executed when a passed request finished ([#215](https://github.com/alibaba/sentinel-golang/pull/215))
 - Improve unit tests of circuit breaker module to avoid massive log ([#216](https://github.com/alibaba/sentinel-golang/pull/216))
-- Add go-micro adapter ([#214](https://github.com/alibaba/sentinel-golang/pull/214), [#219](https://github.com/alibaba/sentinel-golang/pull/219))
+- Add go-micro adapter support ([#214](https://github.com/alibaba/sentinel-golang/pull/214), [#219](https://github.com/alibaba/sentinel-golang/pull/219))
 
 ### Bug fixes
 - Fix test failure in Windows environment ([#195](https://github.com/alibaba/sentinel-golang/pull/195))
