@@ -1,3 +1,12 @@
+## 0.6.1(Staging)
+
+### Features / Enhancements
+
+- Separate original flow.ControlBehavior to TokenCalculateStrategy and ControlBehavior ([#223](https://github.com/alibaba/sentinel-golang/pull/223))
+- Migrate dubbo-go adapter to [dubbo-go](https://github.com/apache/dubbo-go) ([#229](https://github.com/alibaba/sentinel-golang/pull/229))
+- Refine the exported APIs and structure ([#221](https://github.com/alibaba/sentinel-golang/pull/221), [#222](https://github.com/alibaba/sentinel-golang/pull/222), [#227](https://github.com/alibaba/sentinel-golang/pull/227), [#231](https://github.com/alibaba/sentinel-golang/pull/231), [#233](https://github.com/alibaba/sentinel-golang/pull/233))
+
+
 ## 0.6.0
 
 ### Features / Enhancements
