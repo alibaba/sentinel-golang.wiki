@@ -1,4 +1,4 @@
-## 0.6.1(Staging)
+## 0.6.1
 
 ### Features / Enhancements
 
