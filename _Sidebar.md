@@ -12,6 +12,7 @@
   - [动态数据源扩展](https://github.com/alibaba/sentinel-golang/wiki/动态数据源扩展设计)
   - [实时监控](https://github.com/alibaba/sentinel-golang/wiki/实时监控)
   - [日志](https://github.com/alibaba/sentinel-golang/wiki/日志)
+  - [生产环境使用Sentinel手册](https://github.com/alibaba/sentinel-golang/wiki/%E7%94%9F%E4%BA%A7%E7%8E%AF%E5%A2%83%E4%BD%BF%E7%94%A8Sentinel%E6%89%8B%E5%86%8C)
   - [FQA](https://github.com/alibaba/sentinel-golang/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98QA)
   - [Benchmark](https://github.com/alibaba/sentinel-golang/wiki/Benchmark)
   - [Release Notes](https://github.com/alibaba/sentinel-golang/wiki/Release-Notes)
