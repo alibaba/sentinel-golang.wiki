@@ -5,7 +5,7 @@
   - [工作原理](https://github.com/alibaba/sentinel-golang/wiki/工作原理)
   - [配置使用](https://github.com/alibaba/sentinel-golang/wiki/启动配置)
   - [流量控制](https://github.com/alibaba/sentinel-golang/wiki/流量控制)
-  - [并发隔离控制](https://github.com/alibaba/sentinel-golang/wiki/并发隔离隔离)
+  - [并发隔离控制](https://github.com/alibaba/sentinel-golang/wiki/并发隔离)
   - [熔断降级](https://github.com/alibaba/sentinel-golang/wiki/熔断降级)
   - [热点参数限流](https://github.com/alibaba/sentinel-golang/wiki/热点参数限流)
   - [系统自适应流控](https://github.com/alibaba/sentinel-golang/wiki/系统自适应流控)
