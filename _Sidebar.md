@@ -3,7 +3,7 @@
   - [新手指南](https://github.com/alibaba/sentinel-golang/wiki/新手指南)
   - [如何使用](https://github.com/alibaba/sentinel-golang/wiki/如何使用)
   - [工作原理](https://github.com/alibaba/sentinel-golang/wiki/工作原理)
-  - [配置使用](https://github.com/alibaba/sentinel-golang/wiki/启动配置)
+  - [配置方式](https://github.com/alibaba/sentinel-golang/wiki/启动配置)
   - [流量控制](https://github.com/alibaba/sentinel-golang/wiki/流量控制)
   - [并发隔离控制](https://github.com/alibaba/sentinel-golang/wiki/并发隔离)
   - [热点参数限流](https://github.com/alibaba/sentinel-golang/wiki/热点参数限流)
