@@ -18,9 +18,9 @@
 * 优化float的比较
 * block 时候的snapshot的规范化
 * 各个维度的benchmark: 空的slot chain/各个slot的benchmark. 包括QPS/内存/Load   @yuting
-* 去除panic
+* 去除panic  @sanxu0325
 * 优化slot chain  @yuting
-* 文档/英文文档
+* 文档/英文文档 @宿何 + @yuting
 * 配置项的优化
 * 优化日志框架
 * 完善测试。
