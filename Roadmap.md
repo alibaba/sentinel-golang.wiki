@@ -7,18 +7,20 @@
 | 1.0.0 | 2020.9.17 |  |
 
 
-## 主要Feature
+## 1.0 GA主要Feature(API Changes)
 
-1. K8S CRD 作为动态数据源
-2. 标准监控日志导出
-3. 基于Sentinel自定义的标准监控日志调度K8S HPA.
-4. 各个维度的benchmark: 空的slot chain/各个slot的benchmark. 包括QPS/内存/Load
-5. 文档/英文文档
-6. 配置项的优化
-7. 优化日志框架
-8. 完善测试。
+* 监控指标导出标准化
+* K8S CRD 作为动态数据源
+* 热点参数特殊值设置
+* adapter和DataSource拆分
 
 # Enhancement
-
-1. 代码整体review
-2. 日志检查
+* 优化float的比较
+* block 时候的snapshot的规范化
+* 各个维度的benchmark: 空的slot chain/各个slot的benchmark. 包括QPS/内存/Load
+* 去除panic
+* 优化slot chain
+* 文档/英文文档
+* 配置项的优化
+* 优化日志框架
+* 完善测试。
