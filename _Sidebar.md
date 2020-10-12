@@ -17,6 +17,7 @@
   - [FQA](https://github.com/alibaba/sentinel-golang/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98QA)
   - [Benchmark](https://github.com/alibaba/sentinel-golang/wiki/Benchmark)
   - [Release Notes](https://github.com/alibaba/sentinel-golang/wiki/Release-Notes)
+  - [Roadmap](https://github.com/alibaba/sentinel-golang/wiki/Roadmap)
 
 - Proposal
   - [K8S动态数据源](https://github.com/alibaba/sentinel-golang/wiki/%E6%89%A9%E5%B1%95K8S%E5%8A%A8%E6%80%81%E6%95%B0%E6%8D%AE%E6%BA%90)
