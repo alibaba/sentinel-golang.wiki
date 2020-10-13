@@ -16,7 +16,7 @@
 
 # Enhancement
 
-* 优化float的比较               @luckyxiaoqiang   https://github.com/alibaba/sentinel-golang/issues/281
+√ 优化float的比较   @luckyxiaoqiang   https://github.com/alibaba/sentinel-golang/issues/281
 * block 时候的snapshot的规范化   @luckyxiaoqiang   https://github.com/alibaba/sentinel-golang/issues/282
 * 各个维度的benchmark: 空的slot chain/各个slot的benchmark. 包括QPS/内存/Load   @louyuting
 * 优化slot chain  @yuting
