@@ -25,3 +25,4 @@
 * 去除panic       @sanxu0325   https://github.com/alibaba/sentinel-golang/issues/278
 * 日志风格统一     @sanxu0325   https://github.com/alibaba/sentinel-golang/issues/280
 * 完善测试。       @sanxu0325   
+* block 日志
