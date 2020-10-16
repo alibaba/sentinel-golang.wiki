@@ -11,12 +11,12 @@
 
 * 监控指标导出标准化   @宿何
 * K8S CRD 作为动态数据源   @louyuting
-√ 热点参数特殊值设置   @louyuting
+* 热点参数特殊值设置(Done)   @louyuting
 * adapter和DataSource拆分    @louyuting
 
 # Enhancement
 
-√ 优化float的比较   @luckyxiaoqiang   https://github.com/alibaba/sentinel-golang/issues/281
+* 优化float的比较(Done)   @luckyxiaoqiang   https://github.com/alibaba/sentinel-golang/issues/281
 * block 时候的snapshot的规范化   @luckyxiaoqiang   https://github.com/alibaba/sentinel-golang/issues/282
 * 各个维度的benchmark: 空的slot chain/各个slot的benchmark. 包括QPS/内存/Load   @louyuting
 * 优化slot chain  @yuting
