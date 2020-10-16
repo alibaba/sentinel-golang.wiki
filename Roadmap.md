@@ -11,7 +11,7 @@
 
 * 监控指标导出标准化   @宿何
 * K8S CRD 作为动态数据源   @louyuting
-* 热点参数特殊值设置   @louyuting
+√ 热点参数特殊值设置   @louyuting
 * adapter和DataSource拆分    @louyuting
 
 # Enhancement
