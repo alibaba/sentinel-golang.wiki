@@ -13,6 +13,7 @@
 * K8S CRD 作为动态数据源   @louyuting
 * 热点参数特殊值设置(Done)   @louyuting
 * adapter和DataSource拆分    @louyuting
+* rule cache   
 
 # Enhancement
 
