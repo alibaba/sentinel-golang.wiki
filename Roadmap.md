@@ -22,7 +22,7 @@
 * 各个维度的benchmark: 空的slot chain/各个slot的benchmark. 包括QPS/内存/Load   @louyuting
 * 优化slot chain  @yuting
 * 文档/英文文档    @宿何 + @yuting
-* 配置项的优化     @宿何 + @yuting
+* 配置项的优化(Done)     @宿何 + @yuting
 * 去除panic       @sanxu0325   https://github.com/alibaba/sentinel-golang/issues/278
 * 日志风格统一     @sanxu0325   https://github.com/alibaba/sentinel-golang/issues/280
 * 完善测试。       @sanxu0325   
