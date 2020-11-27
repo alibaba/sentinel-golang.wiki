@@ -4,6 +4,8 @@
 >
 > Sentinel Go 最新文档已迁移至 [Sentinel 官方网站](https://sentinelguard.io/zh-cn/docs/golang/basic-api-usage.html)，wiki 中的使用文档不再进行更新。
 
+Go docs: https://pkg.go.dev/github.com/alibaba/sentinel-golang
+
 ---
 
 # Sentinel: The Sentinel of Your Microservices
