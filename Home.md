@@ -1,9 +1,10 @@
 <img src="https://user-images.githubusercontent.com/9434884/43697219-3cb4ef3a-9975-11e8-9a9c-73f4f537442d.png" alt="Sentinel Logo" height="40%" width="40%">
 
 > The wiki had been migrated to [sentinel-website](https://github.com/sentinel-group/sentinel-website/tree/master/docs/zh-cn/golang). This repo is archived. The newest document please refer to [sentinel-website](https://github.com/sentinel-group/sentinel-website/tree/master/docs/zh-cn/golang)
+>
+> Sentinel Go 最新文档已迁移至 [Sentinel 官方网站](https://sentinelguard.io/zh-cn/docs/golang/basic-api-usage.html)，wiki 中的使用文档不再进行更新。
 
-***
-
+---
 
 # Sentinel: The Sentinel of Your Microservices
 
