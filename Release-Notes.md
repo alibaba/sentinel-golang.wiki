@@ -1,3 +1,77 @@
+## v1.0.4
+
+## v1.0.3
+
+Since this version, the adapter and data-source modules were moved back to this repo (under [pkg](https://github.com/alibaba/sentinel-golang/tree/master/pkg) directory).
+
+### Features / Enhancements
+
+- Support extracting "hot-spot" params by key from EntryContext attachments ([#376](https://github.com/alibaba/sentinel-golang/pull/376))
+- Record max concurrency in metric logs ([#371](https://github.com/alibaba/sentinel-golang/pull/371))
+- Deprecate the resource-level slot chain for reliability ([#383](https://github.com/alibaba/sentinel-golang/pull/383))
+
+### Bug Fixes
+
+- Fix LeapArray integer overflow problem on 32-bit platform (#422)
+
+### Dependencies
+
+- Upgrade gopsutil from 3.20.12 to 3.21.6 (#414)
+- Upgrade nacos-sdk-go to v1.0.8 for Nacos data-source (#410)
+
+## v1.0.2
+
+## Bug Fixes
+
+- Fix the potential deadlock bug when LoadRules and multiple resource *Entry* are executed concurrently ([#397](https://github.com/alibaba/sentinel-golang/pull/397))
+
+## v1.0.1
+
+## Bug Fixes
+
+- Fix data race bug in slot chain: in concurrency scenario, use RWLock to avoid slots access data race in SlotChain between RegisterRuleCheckSlotForResource and Entry function ([#337](https://github.com/alibaba/sentinel-golang/pull/337))
+- Fix system module bug: system adaptive rules won't take effect due to absence of slots ([#337](https://github.com/alibaba/sentinel-golang/pull/337))
+
+## v1.0.0 (GA)
+
+We're happy to announce that Sentinel Go 1.0.0 has been released! This is a production-ready GA version with versatile fault-tolerance and flow control capabilities including rate limiting, concurrency limiting (semaphore isolation), throttling, circuit breaking, system adaptive protection and "hot-spot" traffic shaping. We've already provided [plugins for commonly-used frameworks](https://github.com/sentinel-group/sentinel-go-adapters) including Gin, go-micro, gRPC and dubbo-go. We've also made progress in cloud native evolution including Kubernetes CRD data-source, Kubernetes HPA based on Sentinel metrics and plugins for service meshes.
+
+## Features/Enhancements
+
+- Support arbitrary statistic duration for flow control and refactor internal implementation ([#200](https://github.com/alibaba/sentinel-golang/pull/200))
+  - Add `StatIntervalInMs` attribute in `flow.Rule`. When `StatIntervalInMs` > `globalInterval` or `< bucketLength`, we create a new sliding window for it.
+  - Add stat reuse mechanism for flow rules.
+  - Make threshold of flow rule "request amount per interval" rather than QPS.
+- Make internal logger structured and use JSON as default format ([#247](https://github.com/alibaba/sentinel-golang/pull/247))
+- Add "isolation" package and move out concurrency limiting from flow module ([#217](https://github.com/alibaba/sentinel-golang/pull/217))
+- Add Kubernetes CRD data-source implementation ([sentinel-go-datasource-k8s-crd](https://github.com/sentinel-group/sentinel-go-datasource-k8s-crd))
+- Refine fundamental public APIs ([#238](https://github.com/alibaba/sentinel-golang/pull/238), [#239](https://github.com/alibaba/sentinel-golang/pull/239))
+- Support configuring specific items for arbitrary kinds of objects in `hotspot.Rule` and polish data-source ([#252](https://github.com/alibaba/sentinel-golang/pull/252))
+- Add cache mechanism for LoadRules in all rule managers ([#268](https://github.com/alibaba/sentinel-golang/pull/268), [#321](https://github.com/alibaba/sentinel-golang/pull/321), [#322](https://github.com/alibaba/sentinel-golang/pull/322), [#324](https://github.com/alibaba/sentinel-golang/pull/324))
+- Refine circuit breaker State atomic operation ([#276](https://github.com/alibaba/sentinel-golang/pull/276))
+- Refine pooled EntryOptions recycle logic ([#277](https://github.com/alibaba/sentinel-golang/pull/277))
+- Refactor the slot chain execution mechanism: support resource level slot chain to reduce unnecessary slot execution ([#264](https://github.com/alibaba/sentinel-golang/pull/264))
+- Refactor slot chain mechanism and introduce slot order to support priority ([#318](https://github.com/alibaba/sentinel-golang/pull/318))
+- Support config initialization with config parser ([#290](https://github.com/alibaba/sentinel-golang/pull/290))
+- Unify logging style ([#293](https://github.com/alibaba/sentinel-golang/pull/293))
+- Move all adapters and data-source implementations to [sentinel-group](https://github.com/sentinel-group)
+- Upgrade gopsutil to support retrieving system load in Windows ([#329](https://github.com/alibaba/sentinel-golang/pull/329))
+- Change semantic of waitMs to nanosToWait in TokenResult and polish related stat slots ([#332](https://github.com/alibaba/sentinel-golang/pull/332))
+- Improve examples and add benchmarks for all fundamental slots
+- Performance optimization
+
+## Bug Fixes
+
+- Fix potential nil counter bug in currentBucketOfTime of leap array ([#327](https://github.com/alibaba/sentinel-golang/pull/327))
+- Fix the bug that unsigned estimatedQueueingDuration in throttling checker may overflow ([#332](https://github.com/alibaba/sentinel-golang/pull/332))
+- Fix the problem that requests will never be blocked when ratio threshold = 100% ([#315](https://github.com/alibaba/sentinel-golang/pull/315))
+- Fix no limit of batch count in flow throttling checker ([#302](https://github.com/alibaba/sentinel-golang/pull/302))
+
+
+## v0.6.2
+
+- Bug fixes: ban the system metric collector for Windows OS
+
 ## 0.6.1
 
 ### Features / Enhancements
