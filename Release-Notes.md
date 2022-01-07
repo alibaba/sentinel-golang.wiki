@@ -1,5 +1,21 @@
 ## v1.0.4
 
+### Features / Enhancements
+
+- Add metric exporter abstraction and add Prometheus support ([#382](https://github.com/alibaba/sentinel-golang/pull/382))
+- Add customized probe-num support for half-open recovery of circuit breaker ([#428](https://github.com/alibaba/sentinel-golang/pull/428))
+- Disable timestamp cache by default to reduce CPU footprint ([#442](https://github.com/alibaba/sentinel-golang/pull/442))
+
+### Bug Fixes
+
+- Fix fixed pointer size problem in AtomicBucketWrapArray to support 32-bit OS ([#429](https://github.com/alibaba/sentinel-golang/pull/429))
+
+### Integrations
+
+- Add Apollo data-source extension (#444)
+- Polish Sentinel Kubernetes CRD manager/controller with the latest controller-runtime API to support Kubernetes 1.22+ (in [sentinel-go-datasource-k8s-crd](https://github.com/sentinel-group/sentinel-go-datasource-k8s-crd/pull/3))
+- Upgrade Gin from 1.6.3 to 1.7.0 in `pkg/adapters/gin` (#445)
+
 ## v1.0.3
 
 Since this version, the adapter and data-source modules were moved back to this repo (under [pkg](https://github.com/alibaba/sentinel-golang/tree/master/pkg) directory).
