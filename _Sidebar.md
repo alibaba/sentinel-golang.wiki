@@ -9,6 +9,7 @@
   - [热点参数限流](https://github.com/alibaba/sentinel-golang/wiki/热点参数限流)
   - [熔断降级](https://github.com/alibaba/sentinel-golang/wiki/熔断降级)
   - [系统自适应流控](https://github.com/alibaba/sentinel-golang/wiki/系统自适应流控)
+  - [开源框架与组件适配](https://sentinelguard.io/zh-cn/docs/golang/open-source-framework-integrations.html)
   - [实时监控](https://github.com/alibaba/sentinel-golang/wiki/实时监控)
   - [日志](https://github.com/alibaba/sentinel-golang/wiki/日志)
   - [Benchmark](https://github.com/alibaba/sentinel-golang/wiki/Benchmark)
