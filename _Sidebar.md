@@ -1,6 +1,6 @@
 - 文档
   - [整体介绍](https://github.com/alibaba/sentinel-golang/wiki/介绍)
-  - [新手指南](https://github.com/alibaba/sentinel-golang/wiki/新手指南)
+  - [新手指南](https://sentinelguard.io/zh-cn/docs/golang/quick-start.html)
   - [如何使用](https://github.com/alibaba/sentinel-golang/wiki/如何使用)
   - [工作原理](https://github.com/alibaba/sentinel-golang/wiki/工作原理)
   - [配置方式](https://github.com/alibaba/sentinel-golang/wiki/启动配置)
